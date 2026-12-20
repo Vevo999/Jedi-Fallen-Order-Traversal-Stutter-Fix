@@ -1,6 +1,6 @@
 ![Jedi Fallen Order Traversal Stutter Fix](assets/cover.png)
 
-**English** | [Português](README.pt-BR.md)
+**English** | [Português](README.pt-BR.md) | [Tutorial em português](#tutorial-em-português)
 
 # Jedi Fallen Order Traversal Stutter Fix
 
@@ -72,6 +72,66 @@ Open `JFOStreamFix.ini` in Notepad. It is read each time the game starts.
 ### Uninstall
 
 Close the game and open `DESINSTALAR.bat` ("uninstall").
+
+## Tutorial em português
+
+Um mod que reduz os engasgos de travessia do jogo no PC: as travadinhas ao entrar em uma área nova. A explicação completa está na [página em português](README.pt-BR.md).
+
+**[Baixe a versão mais recente](../../releases/latest)**
+
+> **Requisito mínimo: processador com 4 núcleos** e Windows 10 ou 11 de 64 bits. Com 2 núcleos o jogo não passa do primeiro carregamento.
+
+### Instalar
+
+1. Feche o jogo.
+2. Baixe o `JFOStreamFix_2.0.2.zip` em [Releases](../../releases/latest) e extraia o zip inteiro para uma pasta qualquer.
+3. Abra `INSTALAR.bat`. Ele procura o jogo sozinho. Se não achar, cole o caminho da pasta que tem o `starwarsjedifallenorder.exe`. Ele termina em `SwGame\Binaries\Win64`.
+4. Abra o jogo normalmente.
+
+**À mão:** copie `dsound.dll`, `JFOStreamFix.ini`, `JFOStreamFix_cvars.txt` e `JFOStreamFix_gpupool_jogo.txt` para a pasta `SwGame\Binaries\Win64` do jogo. Na Steam, clique com o botão direito no jogo > Gerenciar > Ver arquivos locais para achar a pasta.
+
+Se outro mod já usa um `dsound.dll`, só um dos dois pode ficar ativo. O instalador guarda uma cópia do outro e a devolve quando você desinstala.
+
+### Conferir se funcionou
+
+Depois de abrir o jogo, aparece o arquivo `JFOStreamFix.log` em `SwGame\Binaries\Win64`. A primeira linha diz `JFOStreamFix 2.0.2 loaded`.
+
+### Ajustar o fps
+
+- Desligue qualquer outro limitador de fps (RivaTuner, Special K ou o do driver).
+- Coloque o limite do próprio jogo no valor que você quer ou acima dele. Vale o menor dos dois limites.
+
+### Configurações
+
+Abra o `JFOStreamFix.ini` no Bloco de Notas. Ele é lido cada vez que o jogo abre.
+
+| Ajuste | O que faz |
+|---|---|
+| `FrameLimit=-1` | `-1` automático, `0` desligado, ou o número que quiser, como `60` |
+| `IntroMaxSeconds=0` | `-1` volta a mostrar os vídeos de abertura |
+| `BlackScreenAfterLoading=1.5` | Segundos de tela preta depois de carregar. Aumente se algo aparecer incompleto ao renascer. |
+| `AsyncLoadingThread=1` | Coloque `0` se o jogo travar no carregamento |
+
+### Desinstalar
+
+Feche o jogo e abra `DESINSTALAR.bat`.
+
+### Recomendado: use junto com o SCSKiller
+
+O jogo tem dois tipos de engasgo, e cada ferramenta cuida de um:
+
+| Engasgo | Ferramenta |
+|---|---|
+| Ao entrar em áreas novas (travessia) | Este mod |
+| Shaders compilados durante o jogo | [SCSKiller](https://github.com/BlueHeisenberg/SCSKiller) |
+
+O SCSKiller é um programa gratuito, feito por BlueHeisenberg, que compila os shaders do jogo antes de você jogar. Este jogo usa DirectX 11, e nele o SCSKiller funciona **só em placas NVIDIA**.
+
+1. Baixe o SCSKiller só pela [página oficial](https://github.com/BlueHeisenberg/SCSKiller/releases/latest).
+2. Com o jogo fechado, abra o SCSKiller, coloque Star Wars Jedi: Fallen Order na fila e clique em **Compile**.
+3. Jogue normalmente. Compile de novo depois de atualizar o driver da placa de vídeo.
+
+Se você ligar a opção **Record** do SCSKiller, desligue quando terminar. Se der problema com os dois ativos, coloque `GpuBufferPool=0` no `JFOStreamFix.ini`.
 
 ## How it was done
 
