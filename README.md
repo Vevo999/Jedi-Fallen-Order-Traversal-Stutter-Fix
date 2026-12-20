@@ -167,4 +167,4 @@ Uninstall it, then open an [issue](../../issues) with your PC's specs and the `J
 
 ---
 
-Unofficial fan mod. Not affiliated with or endorsed by Electronic Arts, Respawn Entertainment or Lucasfilm. It contains no game files.
+Unofficial fan mod. Not affiliated with or endorsed by Electronic Arts, Respawn Entertainment or Lucasfilm. It contains no game files. The cover uses the game's Steam artwork, © Electronic Arts and Lucasfilm.

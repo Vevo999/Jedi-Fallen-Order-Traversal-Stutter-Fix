@@ -107,4 +107,4 @@ Desinstale e abra uma [issue](../../issues) com a configuração do seu PC e o a
 
 ---
 
-Mod de fã, não oficial. Sem ligação com a Electronic Arts, a Respawn Entertainment ou a Lucasfilm, e sem aprovação delas. Não contém arquivos do jogo.
+Mod de fã, não oficial. Sem ligação com a Electronic Arts, a Respawn Entertainment ou a Lucasfilm, e sem aprovação delas. Não contém arquivos do jogo. A capa usa a arte do jogo na Steam, © Electronic Arts e Lucasfilm.
