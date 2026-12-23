@@ -6,7 +6,7 @@
 
 Um mod que reduz os engasgos de travessia de **Star Wars Jedi: Fallen Order** no PC: as travadinhas ao entrar em uma área nova.
 
-**[Baixe a versão mais recente](../../releases/latest)** (`JFOStreamFix_2.0.2.zip`)
+**[Baixe a versão mais recente](../../releases/latest)** (`JFOStreamFix_2.0.4.zip`)
 
 > **Requisito mínimo: processador com 4 núcleos** e Windows 10 ou 11 de 64 bits. Com 2 núcleos o jogo não passa do primeiro carregamento.
 
@@ -14,6 +14,8 @@ Um mod que reduz os engasgos de travessia de **Star Wars Jedi: Fallen Order** no
 
 - Divide em vários quadros o trabalho de entrar em áreas novas, que causa os engasgos de travessia.
 - Faz a limpeza de memória do jogo enquanto ele só espera a imagem.
+- Quando um quadro atrasa, o movimento continua liso, sem pular para frente (novo na 2.0.4).
+- A limpeza de memória completa que o jogo pede ao sair de uma área é feita aos poucos, alguns ms por quadro (novo na 2.0.4).
 - Limita o fps com precisão. No automático usa a taxa da tela. Em telas de 100 a 146 Hz fica 5% abaixo (114 fps em 120 Hz, 137 fps em 144 Hz), para continuar dentro do G-Sync/FreeSync.
 - Encurta a tela preta ao continuar e renascer, e pula os vídeos de abertura.
 
@@ -41,7 +43,7 @@ Se você ligar a opção **Record** do SCSKiller, desligue quando terminar. Se d
 ### Instalar
 
 1. Feche o jogo.
-2. Baixe o `JFOStreamFix_2.0.2.zip` em [Releases](../../releases/latest) e extraia o zip inteiro para uma pasta qualquer.
+2. Baixe o `JFOStreamFix_2.0.4.zip` em [Releases](../../releases/latest) e extraia o zip inteiro para uma pasta qualquer.
 3. Abra `INSTALAR.bat`. Ele procura o jogo sozinho. Se não achar, cole o caminho da pasta que tem o `starwarsjedifallenorder.exe`. Ele termina em `SwGame\Binaries\Win64`.
 4. Abra o jogo normalmente.
 
@@ -51,7 +53,7 @@ Se outro mod já usa um `dsound.dll`, só um dos dois pode ficar ativo. O instal
 
 ### Conferir se funcionou
 
-Depois de abrir o jogo, aparece o arquivo `JFOStreamFix.log` em `SwGame\Binaries\Win64`. A primeira linha diz `JFOStreamFix 2.0.2 loaded`.
+Depois de abrir o jogo, aparece o arquivo `JFOStreamFix.log` em `SwGame\Binaries\Win64`. A primeira linha diz `JFOStreamFix 2.0.4 loaded`.
 
 ### Ajustar o fps
 

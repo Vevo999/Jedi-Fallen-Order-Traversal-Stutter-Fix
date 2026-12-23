@@ -6,7 +6,7 @@
 
 A mod that reduces traversal stutter in **Star Wars Jedi: Fallen Order** on PC: the hitches you feel when you walk into a new area.
 
-**[Download the latest version](../../releases/latest)** (`JFOStreamFix_2.0.2.zip`)
+**[Download the latest version](../../releases/latest)** (`JFOStreamFix_2.0.4.zip`)
 
 > **Minimum requirement: a CPU with 4 cores**, and 64-bit Windows 10 or 11. With 2 cores the game does not get past its first loading.
 
@@ -14,6 +14,8 @@ A mod that reduces traversal stutter in **Star Wars Jedi: Fallen Order** on PC: 
 
 - Spreads the work of entering a new area over several frames. That work is what causes the traversal hitches.
 - Runs the game's memory cleanup while the game is only waiting for the picture.
+- When a frame is late, motion carries on smoothly instead of jumping ahead (new in 2.0.4).
+- The full memory cleanup the game asks for when it leaves an area is done a few ms per frame instead of all at once (new in 2.0.4).
 - Limits the frame rate precisely. By default it follows your screen's refresh rate. On 100 to 146 Hz screens it stays 5% below (114 fps at 120 Hz, 137 fps at 144 Hz), to keep the game inside the G-Sync/FreeSync range.
 - Shortens the black screen when you continue a save or respawn, and skips the intro videos.
 
@@ -41,7 +43,7 @@ If you turn on SCSKiller's **Record** option, turn it off when you are done. If 
 ### Install
 
 1. Close the game.
-2. Download `JFOStreamFix_2.0.2.zip` from [Releases](../../releases/latest) and extract the whole zip to any folder.
+2. Download `JFOStreamFix_2.0.4.zip` from [Releases](../../releases/latest) and extract the whole zip to any folder.
 3. Open `INSTALAR.bat` ("install" in Portuguese). It looks for the game by itself. If it cannot find it, paste the path of the folder that contains `starwarsjedifallenorder.exe`. It ends with `SwGame\Binaries\Win64`.
 4. Start the game as usual.
 
@@ -51,7 +53,7 @@ If another mod already uses a `dsound.dll`, only one of them can be active. The 
 
 ### Check that it works
 
-After you start the game, `JFOStreamFix.log` appears in `SwGame\Binaries\Win64`. Its first line says `JFOStreamFix 2.0.2 loaded`.
+After you start the game, `JFOStreamFix.log` appears in `SwGame\Binaries\Win64`. Its first line says `JFOStreamFix 2.0.4 loaded`.
 
 ### Set the frame rate
 
@@ -84,7 +86,7 @@ Um mod que reduz os engasgos de travessia do jogo no PC: as travadinhas ao entra
 ### Instalar
 
 1. Feche o jogo.
-2. Baixe o `JFOStreamFix_2.0.2.zip` em [Releases](../../releases/latest) e extraia o zip inteiro para uma pasta qualquer.
+2. Baixe o `JFOStreamFix_2.0.4.zip` em [Releases](../../releases/latest) e extraia o zip inteiro para uma pasta qualquer.
 3. Abra `INSTALAR.bat`. Ele procura o jogo sozinho. Se não achar, cole o caminho da pasta que tem o `starwarsjedifallenorder.exe`. Ele termina em `SwGame\Binaries\Win64`.
 4. Abra o jogo normalmente.
 
@@ -94,7 +96,7 @@ Se outro mod já usa um `dsound.dll`, só um dos dois pode ficar ativo. O instal
 
 ### Conferir se funcionou
 
-Depois de abrir o jogo, aparece o arquivo `JFOStreamFix.log` em `SwGame\Binaries\Win64`. A primeira linha diz `JFOStreamFix 2.0.2 loaded`.
+Depois de abrir o jogo, aparece o arquivo `JFOStreamFix.log` em `SwGame\Binaries\Win64`. A primeira linha diz `JFOStreamFix 2.0.4 loaded`.
 
 ### Ajustar o fps
 
